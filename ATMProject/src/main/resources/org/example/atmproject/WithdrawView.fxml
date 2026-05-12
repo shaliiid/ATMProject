@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.atmproject.WithdrawController"
+            prefWidth="500" prefHeight="400"
+            style="-fx-background-color: #1e3a5f;">
+
+    <VBox alignment="CENTER" spacing="10"
+          AnchorPane.topAnchor="30"
+          AnchorPane.leftAnchor="100"
+          AnchorPane.rightAnchor="100">
+
+        <Label text="Choose Withdrawal Amount"
+               style="-fx-font-size: 22px; -fx-text-fill: white;" />
+
+        <Button text="\$20" onAction="#withdraw20" prefWidth="220" />
+        <Button text="\$40" onAction="#withdraw40" prefWidth="220" />
+        <Button text="\$60" onAction="#withdraw60" prefWidth="220" />
+        <Button text="\$100" onAction="#withdraw100" prefWidth="220" />
+        <Button text="\$200" onAction="#withdraw200" prefWidth="220" />
+
+        <Label fx:id="messageLabel"
+               style="-fx-text-fill: #00ff99; -fx-font-size: 14px;" />
+
+        <Button text="Back to Main Menu"
+                onAction="#handleBack"
+                prefWidth="220" />
+    </VBox>
+</AnchorPane>

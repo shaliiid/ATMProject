@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.atmproject.BalanceController"
+            prefWidth="500" prefHeight="400"
+            style="-fx-background-color: #1e3a5f;">
+
+    <VBox alignment="CENTER" spacing="18"
+          AnchorPane.topAnchor="60"
+          AnchorPane.leftAnchor="80"
+          AnchorPane.rightAnchor="80">
+
+        <Label text="Balance Inquiry"
+               style="-fx-font-size: 24px; -fx-text-fill: white;" />
+
+        <Label fx:id="balanceLabel"
+               style="-fx-font-size: 18px; -fx-text-fill: #00ff99;" />
+
+        <Button text="Back to Main Menu"
+                onAction="#handleBack"
+                prefWidth="220" />
+    </VBox>
+</AnchorPane>

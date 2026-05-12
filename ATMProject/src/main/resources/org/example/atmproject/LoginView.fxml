@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.atmproject.LoginController"
+            prefWidth="500" prefHeight="400"
+            style="-fx-background-color: #1e3a5f;">
+
+    <VBox alignment="CENTER" spacing="15"
+          AnchorPane.topAnchor="50"
+          AnchorPane.leftAnchor="100"
+          AnchorPane.rightAnchor="100">
+
+        <Label text="Welcome to the ATM"
+               style="-fx-font-size: 24px; -fx-text-fill: white;" />
+
+        <TextField fx:id="accountField"
+                   promptText="Account Number" />
+
+        <PasswordField fx:id="pinField"
+                       promptText="PIN" />
+
+        <Button text="Login"
+                onAction="#handleLogin"
+                prefWidth="200" />
+
+        <Label fx:id="messageLabel"
+               style="-fx-text-fill: red;" />
+
+    </VBox>
+</AnchorPane>

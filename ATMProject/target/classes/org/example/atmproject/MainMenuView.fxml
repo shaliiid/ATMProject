@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.atmproject.MainMenuController"
+            prefWidth="500" prefHeight="400"
+            style="-fx-background-color: #1e3a5f;">
+
+    <VBox alignment="CENTER" spacing="15"
+          AnchorPane.topAnchor="45"
+          AnchorPane.leftAnchor="100"
+          AnchorPane.rightAnchor="100">
+
+        <Label text="Main Menu"
+               style="-fx-font-size: 24px; -fx-text-fill: white;" />
+
+        <Button text="1 - View Balance" onAction="#handleBalance" prefWidth="220" />
+        <Button text="2 - Withdraw Cash" onAction="#handleWithdraw" prefWidth="220" />
+        <Button text="3 - Deposit Funds" onAction="#handleDeposit" prefWidth="220" />
+        <Button text="4 - Transfer Funds" onAction="#handleTransfer" prefWidth="220" />
+        <Button text="5 - Exit" onAction="#handleExit" prefWidth="220" />
+
+    </VBox>
+</AnchorPane>
